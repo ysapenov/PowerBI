@@ -16,6 +16,11 @@ This portfolio covers five years of Power BI work across finance, engineering ma
 
 <img src="assets/previews/fabric-top-10-products.png" alt="Top 10 Products Fabric app with blurred product data"/>
 
+### Fabric capacity monitoring
+**Platform administration · F128 capacity.** I use Microsoft's Fabric Capacity Metrics app to control how much capacity each workload uses. It shows which workspaces and semantic models consume the most compute units (CU), where interactive spikes go over 100% and risk throttling, and which items to optimize or reschedule first. The capacity name is blurred.
+
+<img src="assets/previews/fabric-capacity-metrics.png" alt="Fabric Capacity Metrics: CU by item type, utilization over time, and top items by CU"/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
