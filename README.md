@@ -6,7 +6,7 @@
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Analytics-0078D7?logo=azuredevops&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-source-29B5E8?logo=snowflake&logoColor=white)
 
-This portfolio covers five years of Power BI work across finance, engineering management, metals and mining, and retail. It includes report exports, a reusable template, and the DAX and Power Query code behind them. Client data in the screenshots is masked or synthetic.
+This portfolio covers five years of Power BI work across finance, engineering management, metals and mining, and retail. It includes report exports, a reusable template, and the DAX and Power Query code behind them.
 
 ## Featured reports
 
@@ -71,8 +71,8 @@ Also included: [Azure Data Pipeline](projects/Azure%20Data%20Pipeline/), an end-
 | [`power query/Azure DevOps Commits.pq`](power%20query/Azure%20DevOps%20Commits.pq) | Pulls commits for all repos through the Azure DevOps REST API |
 | [`power query/Azure DevOps Pull Requests.pq`](power%20query/Azure%20DevOps%20Pull%20Requests.pq) | Pulls pull requests and reviewers through the REST API |
 | [`power query/OData filtered.pq`](power%20query/OData%20filtered.pq) | Server-side filtered OData query against Azure DevOps Analytics |
-| [`power query/date filter by paramter.pq`](power%20query/date%20filter%20by%20paramter.pq) | Parameter-driven date filter for incremental-style loads |
-| [`power query/rename columns from master table.pq`](power%20query/rename%20columns%20from%20master%20table.pq) | Renames columns from a mapping table instead of hard-coded steps |
+| [`power query/date filter by paramter.pq`](power%20query/date%20filter%20by%20paramter.pq) | Parameter-driven look-back filter on Snowflake `account_usage` data (feeds the performance template) |
+| [`power query/rename columns from master table.pq`](power%20query/rename%20columns%20from%20master%20table.pq) | Renames Snowflake columns to business names from a mapping table instead of hard-coded steps |
 | [`power query/refresh date.pq`](power%20query/refresh%20date.pq) | "Last refreshed" timestamp table for report footers |
 
 ## Skills shown
