@@ -4,11 +4,17 @@
 ![DAX](https://img.shields.io/badge/DAX-measures-2C5F9E)
 ![Power Query](https://img.shields.io/badge/Power_Query-M-217346)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-Analytics-0078D7?logo=azuredevops&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-apps-117865?logo=microsoftfabric&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-source-29B5E8?logo=snowflake&logoColor=white)
 
 This portfolio covers five years of Power BI work across finance, engineering management, metals and mining, and retail. It includes report exports, a reusable template, and the DAX and Power Query code behind them.
 
 ## Featured reports
+
+### Top 10 Products: Microsoft Fabric app
+**Retail.** An interactive product carousel built in Microsoft Fabric. It ranks the top 10 products by sales for any date range, division and channel, with a detail panel for the selected product. Product data and images are blurred.
+
+<img src="assets/previews/fabric-top-10-products.png" alt="Top 10 Products Fabric app with blurred product data"/>
 
 <table>
 <tr>
